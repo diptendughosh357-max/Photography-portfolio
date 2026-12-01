@@ -26,8 +26,8 @@ export const PHOTOGRAPHER = {
   location: "India",
   experienceType: "Personal photography",
   email: "flimedbyom1126@gmail.com",
-  instagramHandle: "@_fraame.it",
-  instagramUrl: "https://www.instagram.com/_fraame.it",
+  instagramHandle: "@_fraame.it_",
+  instagramUrl: "https://www.instagram.com/_fraame.it_",
   heroIntro:
     "Exploring everyday light, quiet perspective, and natural moments through mobile photography since 2020.",
   aboutLead:
