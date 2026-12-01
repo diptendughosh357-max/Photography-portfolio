@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-serif: var(--font-cormorant), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-jakarta), -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, SFMono-Regular, monospace;
+
+  --color-void: #080808;
+  --color-surface: #111111;
+  --color-elevated: #181818;
+  --color-ivory: #f4f1ea;
+  --color-ash: #a39e93;
+  --color-stone: #6e6a61;
+  --color-tungsten: #c8a97e;
+}
+
+:root {
+  color-scheme: dark;
+  --bg-void: #080808;
+  --bg-surface: #111111;
+  --bg-elevated: #181818;
+  --text-ivory: #f4f1ea;
+  --text-ash: #a39e93;
+  --text-stone: #6e6a61;
+  --accent-tungsten: #c8a97e;
+  --border-hairline: rgba(244, 241, 234, 0.1);
+  --border-strong: rgba(244, 241, 234, 0.2);
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #080808;
+  color: #f4f1ea;
+  overflow-x: clip;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  background-color: #080808;
+  color: #f4f1ea;
+  font-family: var(--font-sans);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background-color: rgba(200, 169, 126, 0.28);
+  color: #f4f1ea;
+}
+
+/* Custom minimal gallery scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #080808;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(244, 241, 234, 0.16);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(200, 169, 126, 0.45);
+}
+
+/* Subtle photographic grain overlay for editorial atmosphere */
+.film-grain {
+  background-image: radial-gradient(rgba(244, 241, 234, 0.045) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* Focus ring styling for keyboard accessibility */
+:focus-visible {
+  outline: 1px solid #c8a97e;
+  outline-offset: 3px;
+}
